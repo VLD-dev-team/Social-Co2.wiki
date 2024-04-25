@@ -1,4 +1,4 @@
-Bienvenue sur la documentation front-end du projet SCO2. Vous retrouverez ici les informations utiles pour comprendre le fonctionnement de l'application Flutter, son arboresence et sa procédure d'installation.
+Bienvenue sur la documentation front-end flutter du projet SCO2. Vous retrouverez ici les informations utiles pour comprendre le fonctionnement de l'application Flutter, son arboresence et sa procédure d'installation.
 
 ## Sommaire
 
