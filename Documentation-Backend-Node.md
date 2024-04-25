@@ -1,4 +1,4 @@
-# Partie serveur
+Bienvenue sur la documentation back-end node du projet SCO2. Vous retrouverez ici les informations utiles pour comprendre le fonctionnement du serveur API, son arboresence et sa procédure d'installation.
 
 ## Sommaire
 
