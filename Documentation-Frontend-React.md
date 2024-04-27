@@ -39,13 +39,24 @@ Dans notre cas, nous avons choisi d'utiliser `Tailwind CSS` et le langage `Types
 
 ### Arborescence du projet 
 
-Le projet se structure en 2 dossiers de fichier distinct : un dossier /app contenant les différentes pages et composants React, et dans notre cas un dossier /public contenant les différentes images utilisés dans la page. 
+Le projet se structure en 2 dossiers de fichier distinct : un dossier /app contenant les différentes pages et composants `React`, et dans notre cas un dossier /public contenant les différentes images utilisés dans la page. 
 
 ## Commandes de bases 
+
+* ```npm run dev``` : Permet de lancer `NextJs` en mode développement, ainsi on obtient en local une version de notre projet mise à jour en temps réel au fur et à mesure que l’on code. 
+* ```npm run start``` : Permet de lancer le serveur `NodeJS` pour un éventuel déploiement.
+* ```npm run build``` : Permet d’obtenir une version de notre projet optimisé à des fins d’hébergement sur un serveur et de publication en ligne. 
 
 ## Composants React 
 
 ## Tailwind CSS
+
+
+Dans le cadre de la création de la page web en `React`, le choix à été fait d’utiliser le framework `CSS` `Tailwind CSS`. Globalement, `Tailwind CSS` repose sur l’utilisation de classes prédéfinies qui nous évite d’écrire des lignes entières de code en CSS. Pour donner un exemple plus précis : 
+
+```
+<div ClassName='bg-blue'><h1>Rend l'arrière-plan bleu</h1></div>
+```
 
 ## Déploiement 
 
