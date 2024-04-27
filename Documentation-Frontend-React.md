@@ -65,6 +65,14 @@ Dans le cadre de la création de la page web en `React`, le choix à été fait 
 
 ## Déploiement 
 
+Le déploiement à des fins de production se fait en utilisant la commande `npm run build`. Cependant cette commande permet d’obtenir 2 types de rendus : un rendu statique et un autre dynamique. La différence majeure entre ces 2 types d’export réside dans le fait que certaines fonctionnalités ne sont pas supportées dans le cadre d’un rendu statique. Nous avons préféré un rendu statique car nous n’avions qu’une seule page web (en `React`) à déployer. Pour obtenir ce type de rendu, il faut modifier le fichier de configuration de `Nextjs` afin de préciser que l’on souhaite un rendu statique comme ceci : 
+
+![image](https://github.com/VLD-dev-team/Social-Co2/assets/158568718/8bcf6235-075a-41f8-8e7a-77c41e00237a)
+
+
+L’exécution de la commande produit un dossier `out` avec des fichiers au format `HTML` que l’on peut ensuite déployer sur un serveur. 
+
+
 ## Ressources 
 
 * Documentation React : https://react.dev/learn
