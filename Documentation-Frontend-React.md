@@ -24,7 +24,17 @@
 ## Initialisation d'un nouveau projet  
 1. Installation des paquets nécessaires à la création d’un projet NextJs (nécessite au préalable d’installer NojeJs sur sa machine) :
 
- `npm install next@latest react@latest react-dom@latest`
+```
+npm install next@latest react@latest react-dom@latest
+```
+2. Ensuite on utilise la commande : 
+```
+npx create-next-app@latest 
+```
+3. On peut ensuite définir le nom du projet ainsi que différents paramètres : 
+
+![image](https://github.com/VLD-dev-team/Social-Co2/assets/158568718/421d9a66-983b-4dec-9393-246643f1acb6)
+
 
 ## Commandes de bases 
 
