@@ -22,6 +22,9 @@
   * Documentation Tailwind CSS
 
 ## Initialisation d'un nouveau projet  
+1. Installation des paquets nécessaires à la création d’un projet NextJs (nécessite au préalable d’installer NojeJs sur sa machine) :
+
+ `npm install next@latest react@latest react-dom@latest`
 
 ## Commandes de bases 
 
