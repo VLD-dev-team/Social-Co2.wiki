@@ -49,8 +49,13 @@ Le projet se structure en 2 dossiers de fichier distinct : un dossier /app conte
 
 ## Composants React 
 
-## Tailwind CSS
+### Qu’est ce qu’un composant React
 
+Un composant `React` peut se définir comme une fonction `Javascript` avec du code `HTML` à l’intérieur. Traditionnellement, on utilise le préfixe `export default` suivi du nom de notre composant en utilisant la syntaxe `function Nom_de_la_fontion`, ici il est important de noter l’usage obligatoire d’une lettre majuscule pour le nom de notre composant sinon cela ne fonctionne pas.
+
+![image](https://github.com/VLD-dev-team/Social-Co2/assets/158568718/4314e936-96b0-4a3e-a73c-f8b87a3270f3)
+
+## Tailwind CSS
 
 Dans le cadre de la création de la page web en `React`, le choix à été fait d’utiliser le framework `CSS` `Tailwind CSS`. Globalement, `Tailwind CSS` repose sur l’utilisation de classes prédéfinies qui nous évite d’écrire des lignes entières de code en CSS. Pour donner un exemple plus précis : 
 
