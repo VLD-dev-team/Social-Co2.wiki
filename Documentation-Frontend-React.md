@@ -19,4 +19,6 @@
 * Ressources 
   * Documentation React 
   * Documentation NextJS
-  * Documentation Tailwind CSS 
+  * Documentation Tailwind CSS
+
+## Initialisation d'un nouveau projet  
