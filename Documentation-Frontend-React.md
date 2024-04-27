@@ -33,8 +33,8 @@
 
 ## Ressources 
 
-[Documentation React ](https://react.dev/learn)
+* Documentation React : https://react.dev/learn
 
-[Documentation NextJS](https://nextjs.org/docs)
+* Documentation NextJS : https://nextjs.org/docs
 
-[Documentation Tailwind CSS](https://tailwindcss.com/docs/installation)
+* Documentation Tailwind CSS : https://tailwindcss.com/docs/installation
