@@ -1,11 +1,11 @@
 # Sommaire 
 
-## Initialisation d’un nouveau projet
--	Installation de Nextjs, React, Tailwind CSS
--	Initialisation du projet 
--	Arborescence du projet  
+### Initialisation d’un nouveau projet
+* Installation de Nextjs, React, Tailwind CSS
+* Initialisation du projet 
+* Arborescence du projet  
 
-## Commandes de base 
+### Commandes de base 
 -	Next start 
 -	Next dev
 -	Next build 
