@@ -1,4 +1,4 @@
-# Documentation utilisateur
+Bienvenue sur la documentation utilisateur du projet SCO2.
 
 ## Sommaire
 
